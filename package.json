@@ -1,6 +1,6 @@
 {
     "name": "@n3rdw1z4rd/smoke-ui",
-    "version": "0.4.1",
+    "version": "0.5.0",
     "description": "Moved into @n3rdw1z4rd/core: this package only re-exports @n3rdw1z4rd/core and @n3rdw1z4rd/core/smoke-ui, so old imports keep working.",
     "type": "module",
     "main": "./dist/index.js",
