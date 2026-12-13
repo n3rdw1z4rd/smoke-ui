@@ -43,10 +43,10 @@
     "author": "n3rdw1z4rd",
     "license": "MIT",
     "peerDependencies": {
-        "@n3rdw1z4rd/core": ">0.26.2"
+        "@n3rdw1z4rd/core": "^0.27.0"
     },
     "devDependencies": {
-        "@n3rdw1z4rd/core": ">0.26.2",
+        "@n3rdw1z4rd/core": "^0.27.0",
         "tsdown": "^0.23.7",
         "typescript": "^6.0.3"
     },
